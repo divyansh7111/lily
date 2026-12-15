@@ -18,7 +18,7 @@ The following image illustrates the visual output of the project.
 - **Leaves:** Green leaves procedurally generated from individual points.
 - **Branching stems:** Connecting the flowers, bud, and leaves into a single plant structure.
 - **Connecting lines:** Subtle lines between nearby surface points, adding depth and structure to the composition.
-- **Organic animation:** Slow breathing-like movement, surface ripples, and a fine grain shimmer.
+- **Organic animation:** Slow breathing-like movement, surface ripples, and a fine grain shimmering.
 
 ## Technologies Used
 
